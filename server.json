@@ -1,0 +1,33 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.npipulse/npi-oig-lookup",
+  "title": "NPIPulse NPI and OIG Exclusion Lookup",
+  "description": "NPI lookup from CMS NPPES with the OIG LEIE exclusion check and new clinics by state.",
+  "version": "1.0.0",
+  "websiteUrl": "https://npipulse.com/npi-registry-api/",
+  "icons": [
+    {
+      "src": "https://npipulse.com/static/img/favicon.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://npipulse.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional: Bearer <NPIPulse API key>. Without it the free tools work with a daily limit.",
+          "isRequired": false,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/blureshot/npipulse-mcp",
+    "source": "github"
+  }
+}

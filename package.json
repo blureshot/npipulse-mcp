@@ -1,0 +1,34 @@
+{
+  "name": "npipulse-mcp",
+  "version": "1.0.0",
+  "description": "NPIPulse: NPI lookup from CMS NPPES with the OIG LEIE exclusion check and new clinics by state. MCP stdio bridge.",
+  "mcpName": "com.npipulse/npi-oig-lookup",
+  "bin": {
+    "npipulse-mcp": "bin/npipulse-mcp.js"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "mcp-remote": "^0.19.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "npi",
+    "nppes",
+    "oig",
+    "leie",
+    "exclusion-check",
+    "healthcare",
+    "credentialing",
+    "npipulse"
+  ],
+  "homepage": "https://npipulse.com/npi-registry-api/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/blureshot/npipulse-mcp.git"
+  },
+  "license": "MIT"
+}
