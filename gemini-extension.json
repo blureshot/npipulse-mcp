@@ -1,0 +1,10 @@
+{
+  "name": "npipulse",
+  "description": "NPIPulse: NPI lookup from CMS NPPES, OIG LEIE exclusion check and new clinics by state.",
+  "version": "1.0.0",
+  "mcpServers": {
+    "npipulse": {
+      "httpUrl": "https://npipulse.com/mcp"
+    }
+  }
+}
